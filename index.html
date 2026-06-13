@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Name Tag - Pavitranjalli Thanabal</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background: linear-gradient(135deg, #f3f4f6 0%, #e5e7eb 100%);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            padding: 20px;
+        }
+
+        .name-tag {
+            width: 280px;
+            height: 480px;
+            background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 50%, #ffffff 100%);
+            border-radius: 20px;
+            padding: 20px;
+            box-shadow: 0 15px 50px rgba(0, 0, 0, 0.3), inset 0 1px 0 rgba(255, 255, 255, 0.2);
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .name-tag::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -30%;
+            width: 250px;
+            height: 250px;
+            background: rgba(255, 255, 255, 0.15);
+            border-radius: 50%;
+            z-index: 0;
+        }
+
+        .content-wrapper {
+            position: relative;
+            z-index: 1;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            height: 100%;
+        }
+
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 10px;
+        }
+
+        .company-logo-container {
+            width: 60px;
+            height: 60px;
+            background: white;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+            flex-shrink: 0;
+            padding: 5px;
+        }
+
+        .company-logo-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            border-radius: 8px;
+        }
+
+        .header-text {
+            flex: 1;
+        }
+
+        .number-tag {
+            background: white;
+            color: #1e3a8a;
+            padding: 6px 10px;
+            border-radius: 20px;
+            font-size: 10px;
+            font-weight: 800;
+            letter-spacing: 1.5px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            min-width: 90px;
+        }
+
+        .company-name {
+            color: white;
+            font-size: 9px;
+            font-weight: 700;
+            letter-spacing: 0.3px;
+            line-height: 1.3;
+            text-transform: uppercase;
+            margin-top: 6px;
+        }
+
+        .profile-section {
+            display: flex;
+            justify-content: center;
+            margin: 8px 0;
+            flex-grow: 1;
+            align-items: center;
+        }
+
+        .profile-picture {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            border: 4px solid white;
+            object-fit: cover;
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+            background: #e5e7eb;
+        }
+
+        .name-section {
+            text-align: center;
+            color: white;
+            margin-top: 8px;
+        }
+
+        .full-name {
+            font-size: 18px;
+            font-weight: 800;
+            letter-spacing: -0.3px;
+            margin-bottom: 4px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+            line-height: 1.2;
+        }
+
+        .divider {
+            height: 2px;
+            background: rgba(255, 255, 255, 0.7);
+            margin: 6px auto;
+            width: 50%;
+        }
+
+        .role-section {
+            text-align: center;
+            margin-top: 6px;
+        }
+
+        .role-title {
+            color: #dbeafe;
+            font-size: 8px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 3px;
+        }
+
+        .position {
+            color: white;
+            font-size: 11px;
+            font-weight: 700;
+            line-height: 1.3;
+        }
+
+        .footer-section {
+            margin-top: auto;
+            display: flex;
+            justify-content: center;
+            gap: 6px;
+            align-items: center;
+        }
+
+        .badge {
+            background: rgba(255, 255, 255, 0.25);
+            color: white;
+            padding: 4px 10px;
+            border-radius: 15px;
+            font-size: 8px;
+            font-weight: 700;
+            border: 1px solid rgba(255, 255, 255, 0.5);
+            letter-spacing: 0.5px;
+        }
+
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+            }
+            .name-tag {
+                box-shadow: none;
+                margin: 0;
+                border-radius: 0;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .name-tag {
+                width: 100%;
+                max-width: 280px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="name-tag">
+        <div class="content-wrapper">
+            <div class="header">
+                <div class="header-text">
+                    <div class="company-name">JETOUR AUTOMOBILE<br>MALAYSIA SDN BHD</div>
+                </div>
+                <div>
+                    <div class="company-logo-container">
+                        <img src="https://jetour.com.my/index_files/header_logo.ckUEXFRN.webp" alt="JETOUR Automobile Logo">
+                    </div>
+                    <div class="number-tag">60200018</div>
+                </div>
+            </div>
+
+            <div class="profile-section">
+                <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEAYABgAAD/2wBDAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDL/2wBDAQkJCQwLDBgNDRgyIRwhMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjL/wAARCAAkACQDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWm5ybnJ2eoqOkpaanqKmqsrO0tba2uLm6wsPExcbHyMnK0tPU1dbW2Nna4uPk5ebn6Onq8vP09fb2+Pn6/8QAHwEAAwEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlbaWmJmaoqOkpaanqKmqsrO0tba2uLm6wsPExcbHyMnK0tPU1fbW2Nna4uPk5ebn6Onq8vP09fb2+Pn6/9oADAMBAAIRAxEAPwD5+ooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigD/2Q==" alt="Profile Picture" class="profile-picture">
+            </div>
+
+            <div class="name-section">
+                <div class="full-name">Pavitranjalli<br>Thanabal</div>
+                <div class="divider"></div>
+            </div>
+
+            <div class="role-section">
+                <div class="role-title">Position</div>
+                <div class="position">General Management<br>Department</div>
+            </div>
+
+            <div class="footer-section">
+                <div class="badge">EMPLOYEE</div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
